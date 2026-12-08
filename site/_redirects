@@ -1,0 +1,9 @@
+# Cloudflare-Weiterleitungen (ersetzt die alte .htaccess von easyname)
+# /impressum.html -> /impressum und /impressum/ -> /impressum erledigt Cloudflare automatisch.
+
+# Alte WordPress- und Spam-Sitemaps auf die echte Sitemap
+/wp-sitemap.xml        /sitemap.xml  301
+/sitemap_index.xml     /sitemap.xml  301
+/sitemap-index.xml     /sitemap.xml  301
+/post-sitemap.xml      /sitemap.xml  301
+/page-sitemap.xml      /sitemap.xml  301

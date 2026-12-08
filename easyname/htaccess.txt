@@ -1,0 +1,5 @@
+# Reserve: Weiterleitung 0815brandsgmbh.at (ohne www) -> https://www.0815brandsgmbh.at
+# Nur nötig, wenn die Weiterleitung nicht direkt in den easyname-Einstellungen geht.
+# In den Webordner der Domain legen und in ".htaccess" umbenennen.
+RewriteEngine On
+RewriteRule ^(.*)$ https://www.0815brandsgmbh.at/$1 [R=301,L]
