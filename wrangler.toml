@@ -1,0 +1,4 @@
+# Cloudflare-Pages-Einstellungen (gelten statt der Einstellungen im Dashboard)
+name = "0815brandsgmbh"
+pages_build_output_dir = "./site"
+compatibility_date = "2026-12-01"
