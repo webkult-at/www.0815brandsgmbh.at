@@ -21,9 +21,9 @@ Gehostet bei **Cloudflare Pages**, Domain bei **easyname**.
 
 ## Cloudflare-Einstellungen
 
-- Projekt: **0815** (Test-Adresse: 0815.pages.dev)
+- Projekt: **0815brandsgmbh** (Test-Adresse: 0815brandsgmbh.pages.dev)
 - Framework preset: **None**, Build command: *(leer)*, Build output directory: **`site`**, Production branch: **`main`**
-- Custom domain: **www.0815brandsgmbh.at** (CNAME `www` bei easyname → `0815.pages.dev`)
+- Custom domain: **www.0815brandsgmbh.at** (CNAME `www` bei easyname → `0815brandsgmbh.pages.dev`)
 - 0815brandsgmbh.at ohne www: Weiterleitung bei easyname (301 auf https://www.0815brandsgmbh.at)
 - Web Analytics: im Pages-Projekt unter *Metrics* aktiviert
 
